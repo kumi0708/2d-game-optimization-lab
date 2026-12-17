@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>灯火の谷 — 2D Game Optimization Lab</title>
+<meta name="description" content="14の2Dゲーム最適化手法を、遊びながらON/OFFして確かめるWebGL2ゲーム">
+<meta property="og:title" content="灯火の谷 / Lantern Vale">
+<meta property="og:image" content="https://kumi0708.github.io/2d-game-optimization-lab/docs/images/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23121a36'/><path d='M16 5l7 6H9zM11 13h10v11H11z' fill='%23ffc861'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas><canvas id="overlay"></canvas>
+<div id="loading">絵を描いています… / Painting sprites…</div>
+<div id="hud"><div id="hp"><i></i></div><div id="stats"></div></div>
+<div id="mini"><canvas id="map"></canvas><i id="me"></i></div>
+<button id="lab-open" aria-controls="lab"></button><aside id="lab"></aside>
+<div id="stick"><i></i></div><div id="toast" role="status"></div>
+<main id="title"><div><h1 id="t-title"></h1><p id="t-sub"></p><p id="t-goal"></p><div class="btns"><button id="start"></button><button id="tour"></button></div><div id="keys"></div><nav><a id="lang"></a><a href="https://github.com/kumi0708/2d-game-optimization-lab">GitHub</a></nav></div></main>
+<dialog id="bench"></dialog>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

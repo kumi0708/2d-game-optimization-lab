@@ -1,0 +1,11 @@
+{
+  "name": "2d-game-optimization-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test test/*.test.js"
+  }
+}
